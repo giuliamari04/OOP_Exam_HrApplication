@@ -1,0 +1,153 @@
+[
+  {
+    "id": 1,
+    "name": "Mario",
+    "surname": "Rossi",
+    "email": "mario.rossi@example.com",
+    "jobLevel": "JUNIOR",
+    "position": "DEVELOPER",
+    "status": "APPLIED",
+    "process": {
+      "stage": "SCREENING"
+    },
+    "tasks": [
+      {
+        "name": "screening",
+        "stage": "SCREENING",
+        "completed": true,
+        "result": "PASSED"
+      }
+    ],
+    "observers": [
+      {}
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Anna",
+    "surname": "Bianchi",
+    "email": "anna.bianchi@example.com",
+    "jobLevel": "SENIOR",
+    "position": "DESIGNER",
+    "status": "APPLIED",
+    "process": {
+      "stage": "SCREENING"
+    },
+    "tasks": [
+      {
+        "name": "screening",
+        "stage": "SCREENING",
+        "completed": true,
+        "result": "PASSED"
+      },
+      {
+        "name": "Test tecnico",
+        "stage": "TECHNICAL_TEST",
+        "completed": true,
+        "result": "PASSED"
+      }
+    ],
+    "observers": [
+      {}
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Luca",
+    "surname": "Verdi",
+    "email": "luca.verdi@example.com",
+    "jobLevel": "MID",
+    "position": "MANAGER",
+    "status": "APPLIED",
+    "process": {
+      "stage": "SCREENING"
+    },
+    "tasks": [
+      {
+        "name": "screening",
+        "stage": "SCREENING",
+        "completed": true,
+        "result": "PASSED"
+      },
+      {
+        "name": "Test tecnico",
+        "stage": "TECHNICAL_TEST",
+        "completed": true,
+        "result": "PASSED"
+      }
+    ],
+    "observers": [
+      {}
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Sara",
+    "surname": "Neri",
+    "email": "sara.neri@example.com",
+    "jobLevel": "SENIOR",
+    "position": "DESIGNER",
+    "status": "HIRED",
+    "process": {
+      "stage": "SCREENING"
+    },
+    "tasks": [
+      {
+        "name": "screening",
+        "stage": "SCREENING",
+        "completed": true,
+        "result": "PASSED"
+      },
+      {
+        "name": "Test tecnico",
+        "stage": "TECHNICAL_TEST",
+        "completed": true,
+        "result": "PASSED"
+      },
+      {
+        "name": "colloquio",
+        "stage": "INTERVIEW",
+        "completed": true,
+        "result": "PASSED"
+      },
+      {
+        "name": "test logico",
+        "stage": "PRACTICAL_TEST",
+        "completed": true,
+        "result": "PASSED"
+      }
+    ],
+    "observers": [
+      {}
+    ]
+  },
+  {
+    "id": 5,
+    "name": "giulia",
+    "surname": "mariano",
+    "email": "dhhd@shd.com",
+    "jobLevel": "JUNIOR",
+    "position": "DEVELOPER",
+    "status": "REJECTED",
+    "process": {
+      "stage": "OFFER"
+    },
+    "tasks": [
+      {
+        "name": "Screening CV",
+        "stage": "SCREENING",
+        "completed": true,
+        "result": "PASSED"
+      },
+      {
+        "name": "Test interview",
+        "stage": "INTERVIEW",
+        "completed": true,
+        "result": "FAILED"
+      }
+    ],
+    "observers": [
+      {}
+    ]
+  }
+]

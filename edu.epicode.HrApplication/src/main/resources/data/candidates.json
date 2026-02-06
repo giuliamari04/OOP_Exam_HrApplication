@@ -1,0 +1,100 @@
+[
+  {
+    "name": "Mario",
+    "surname": "Rossi",
+    "email": "mario.rossi@example.com",
+    "jobLevel": "JUNIOR",
+    "position": "DEVELOPER",
+    "status": "APPLIED",
+    "stage": "SCREENING",
+    "tasks": [
+      {
+        "name": "screening",
+        "type": "SCREENING",
+        "completed": true,
+        "result": "PASSED"
+      }
+    ]
+  },
+  {
+    "name": "Anna",
+    "surname": "Bianchi",
+    "email": "anna.bianchi@example.com",
+    "jobLevel": "SENIOR",
+    "position": "DESIGNER",
+    "status": "APPLIED",
+    "stage": "INTERVIEW",
+    "tasks": [
+      {
+       "name": "screening",
+        "type": "SCREENING",
+        "completed": true,
+        "result": "PASSED"
+      },
+      {
+        "name": "Test tecnico",
+        "type": "TECHNICAL_TEST",
+        "completed": true,
+        "result": "PASSED"
+      }
+    ]
+  },
+  {
+    "name": "Luca",
+    "surname": "Verdi",
+    "email": "luca.verdi@example.com",
+    "jobLevel": "MID",
+    "position": "MANAGER",
+    "status": "APPLIED",
+    "stage": "TECHNICAL_TEST",
+    "tasks": [
+      {        
+        "name": "screening",
+        "type": "SCREENING",
+        "completed": true,
+        "result": "PASSED"
+      },
+      {
+        "name": "Test tecnico",
+        "type": "TECHNICAL_TEST",
+        "completed": true,
+        "result": "PASSED"
+      }
+    ]
+  },
+  {
+    "name": "Sara",
+    "surname": "Neri",
+    "email": "sara.neri@example.com",
+    "jobLevel": "SENIOR",
+    "position": "DESIGNER",
+    "status": "HIRED",
+    "stage": "OFFER",
+    "tasks": [
+      {
+        "name": "screening",
+        "type": "SCREENING",
+        "completed": true,
+        "result": "PASSED"
+      },
+      {
+        "name": "Test tecnico",
+        "type": "TECHNICAL_TEST",
+        "completed": true,
+        "result": "PASSED"
+      },
+      {
+        "name": "colloquio",
+        "type": "INTERVIEW",
+        "completed": true,
+        "result": "PASSED"
+      },
+      {
+        "name": "test logico",
+        "type": "PRACTICAL_TEST",
+        "completed": true,
+        "result": "PASSED"
+      }
+    ]
+  }
+]
