@@ -103,15 +103,15 @@ gradle run --console=plain #per avere una console pulita senza barre di progress
 ```
 ## Menu Options:
 
-1 → Create a new candidate
-2 → Import candidates from JSON
-3 → Show candidate details
-4 → Assign task to a candidate
-5 → Evaluate candidate tasks or CV
-6 → Record candidate response to offer
-7 → Generate a process report
-8 → Export candidates to JSON
-0 → Exit
+- 1 → Create a new candidate
+- 2 → Import candidates from JSON
+- 3 → Show candidate details
+- 4 → Assign task to a candidate
+- 5 → Evaluate candidate tasks or CV
+- 6 → Record candidate response to offer
+- 7 → Generate a process report
+- 8 → Export candidates to JSON
+- 0 → Exit
 
 ## Example Workflow:
 - Create a candidate or upload json.
