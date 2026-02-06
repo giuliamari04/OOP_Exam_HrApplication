@@ -76,9 +76,10 @@ public class TaskEvaluationMenu {
             }
 
             taskToEvaluate.evaluate(score);
+            String result = (taskToEvaluate.getResult()=="null") ? "not evaluated yet" :taskToEvaluate.getResult();
             System.out.println("Task completed: "
                     + taskToEvaluate.getName()
-                    + " | Result: " + taskToEvaluate.getResult());
+                    + " | Result: " + result);
 
             // UNA FAILED = REJECTED
             if (score == TaskResult.FAILED) {

@@ -20,7 +20,7 @@ public class StringsUtil {
             System.out.println(
                     "----------------------------------------------------------------------------------------------------");
 
-            System.out.println(c.getId()+" ID "+c.getFullName() + "("+c.getJobLevel()+" : status "+ c.getStatus()+") ha " + c.getTasks().size() + " tasks assegnate");
+            System.out.println(c.getId()+" ID "+c.getFullName() + "("+c.getJobLevel()+" : status "+ c.getStatus()+") has " + c.getTasks().size() + " tasks assigned");
             for (HiringTask t : c.getTasks()) {
                 System.out.println(" - task name:" + t.getName() + " | task stage: " + t.getStage() + " | Completed: "
                         + t.isCompleted());
@@ -110,7 +110,7 @@ public class StringsUtil {
             System.out.println(" - Task name: " + t.getName()
                     + " | Stage: " + t.getStage()
                     + " | Completed: " + t.isCompleted()
-                    + " | Result: " + (t.getResult() != null ? t.getResult() : "not evaluated"));
+                    + " | Result: " + (t.getResult() != "null" ? t.getResult() : "not evaluated yet"));
         }
         System.out.println(
                 "----------------------------------------------------------------------------------------------------");

@@ -61,7 +61,7 @@ public class TaskMenu {
 
                 if (!alreadyAssigned) {
                     filteredTasks.add(available);
-                    logger.info("Task disponibili: "+ available);
+                    // logger.info("Task disponibili: "+ available);
                 }
             }
 
