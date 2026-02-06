@@ -21,7 +21,7 @@ public class CandidateReport {
      * Sovrascrive automaticamente il file se esiste già
      */
     public static void exportToJson(List<Candidate> candidates, String filename) {
-        Path folderPath = Paths.get("java/service/report/reportJson");
+        Path folderPath = Paths.get("src/main/java/service/report/reportJson");
         Path filePath = folderPath.resolve(filename + ".json");
 
         try {
