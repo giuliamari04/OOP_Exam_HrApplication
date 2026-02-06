@@ -1,4 +1,4 @@
-# Sistema di Gestione Candidati HR
+# HrApplication - Sistema di Gestione Candidati HR
 
 ## Panoramica
 Questo è un sistema **console-based** per la gestione dei candidati in ambito **Risorse Umane**, sviluppato in Java.  
@@ -85,11 +85,11 @@ src/main/
 **Architectural Diagram**  
 ![Architectural Diagram](UML/ArchitectureDiagram.png)
 
-Il Class Diagram dovrebbe mostrare Candidate, HiringTask, HiringProcess, JobLevel, JobPosition, ecc. con relazioni (composizione, ereditarietà, associazioni).
+Il Class Diagram mostra Candidate, HiringTask, HiringProcess, JobLevel, JobPosition, ecc. con relazioni (composizione, ereditarietà, associazioni).
 
-L’Architectural Diagram dovrebbe mostrare il flusso principale:
+L’Architectural Diagram mostra il flusso principale:
 
-Input candidati → assegnazione task → avanzamento stage → reporting observer → output JSON/CSV.
+Input candidati → assegnazione task → avanzamento stage → reporting observer → output JSON.
 
 ## Usage
 
